@@ -10,7 +10,7 @@
     <button type="submit">Register</button>
 </form>
 
-<a href="?action=login">Go to Login</a>
+<a href="login.php">Go to Login</a>
 
 </body>
 </html>
